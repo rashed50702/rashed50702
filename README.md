@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  10+ years building multi-module business platforms with PHP, Laravel and Vue.js.<br/>
-  Currently leading the Management Information System at Centre for Zakat Management.
+  8+ years building multi-module business platforms with PHP, Laravel and Vue.js.<br/>
+  Currently building the Management Information System at Centre for Zakat Management.
 </p>
 
 <p align="center">
@@ -23,26 +23,17 @@
 <h2 align="center">GitHub Contributions</h2>
 
 <p align="center">
+  <a href="https://github.com/rashed50702"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rashed50702&theme=tokyonight" alt="Profile details" width="98%"/></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/rashed50702"><img src="https://streak-stats.demolab.com?user=rashed50702&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" width="49%"/></a>
-  <a href="https://github.com/rashed50702?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=rashed50702&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" width="49%"/></a>
+  <a href="https://github.com/rashed50702?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rashed50702&theme=tokyonight" alt="GitHub Stats" width="49%"/></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/rashed50702"><img src="https://github-readme-activity-graph.vercel.app/graph?username=rashed50702&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution Graph" width="98%"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/rashed50702?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rashed50702&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" width="49%"/></a>
+  <a href="https://github.com/rashed50702?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rashed50702&theme=tokyonight" alt="Most commit language" width="49%"/></a>
   <a href="https://github.com/rashed50702"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rashed50702&theme=tokyonight&utcOffset=6" alt="Productive Time" width="49%"/></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/rashed50702">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rashed50702/rashed50702/output/github-snake-dark.svg"/>
-      <img src="https://raw.githubusercontent.com/rashed50702/rashed50702/output/github-snake.svg" alt="Contribution snake"/>
-    </picture>
-  </a>
 </p>
 
 <p align="center"><sub>Most of my professional work is in private organisation repositories, so it is counted in the contribution graph but not listed publicly.</sub></p>
